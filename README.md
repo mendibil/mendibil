@@ -15,8 +15,8 @@ Here are some ideas to get you started:
 
 # Alex Diaz de Mendibil Dosaiguas
 
-Barcelona, Spain
-LinkedIn: [https://linkedin.com/in/a-d/](https://linkedin.com/in/a-d/)
+- Barcelona, Spain
+- LinkedIn: [https://linkedin.com/in/a-d/](https://linkedin.com/in/a-d/)
 
 ## About
 
